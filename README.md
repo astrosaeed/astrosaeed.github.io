@@ -1,1 +1,15 @@
-This is the source code to Jon Barron's public academic website: https://jonbarron.info/. You are welcome to clone this code for your own personal use, just please attribute the source to the original website or to this repo. If you do clone this website, feel free to add an attribution link to your own downstream website in index.html if you want.
+# astrosaeed.github.io
+
+Source code of Saeid Amiri's academic website: https://astrosaeed.github.io
+
+It is a single static page, published with GitHub Pages:
+
+- `index.html`: bio, papers, work experience, service and resources
+- `stylesheet.css`: styles
+- `images/`: pictures and short demo clips
+
+To preview it, open `index.html` in a browser. Pushing to `master` updates the live site.
+
+## Credit
+
+The design is based on [Jon Barron's website](https://jonbarron.info/). If you reuse this code, please keep the credit to the original.
